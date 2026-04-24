@@ -58,3 +58,4 @@ This is a modern MERN-stack (without MongoDB for simplicity, but easily addable)
 - **\`POST /api/rewrite\`**: Takes a resume object and extracted keywords, and uses Gemini to naturally insert the keywords into the resume's experience and summary sections without hallucinating facts.
 - **\`POST /api/score\`**: Calculates a percentage score based on how many extracted keywords are present in the optimized resume.
 - **\`POST /api/pdf\`**: Receives styled HTML string from the frontend and uses Puppeteer Headless Chrome to render and return a downloadable PDF buffer.
+
