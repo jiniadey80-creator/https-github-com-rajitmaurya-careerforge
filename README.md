@@ -32,6 +32,8 @@ This is a modern MERN-stack (without MongoDB for simplicity, but easily addable)
 3. Add your Gemini API Key in \`backend/.env\`:
    \`\`\`env
    PORT=5000
+   MONGO_URI=mongodb://127.0.0.1:27017/careerforge
+   JWT_SECRET=replace_with_a_long_random_secret
    GEMINI_API_KEY=your_gemini_api_key_here
    \`\`\`
 4. Start the backend development server:
@@ -58,4 +60,3 @@ This is a modern MERN-stack (without MongoDB for simplicity, but easily addable)
 - **\`POST /api/rewrite\`**: Takes a resume object and extracted keywords, and uses Gemini to naturally insert the keywords into the resume's experience and summary sections without hallucinating facts.
 - **\`POST /api/score\`**: Calculates a percentage score based on how many extracted keywords are present in the optimized resume.
 - **\`POST /api/pdf\`**: Receives styled HTML string from the frontend and uses Puppeteer Headless Chrome to render and return a downloadable PDF buffer.
-
